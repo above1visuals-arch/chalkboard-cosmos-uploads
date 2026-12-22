@@ -1,0 +1,20 @@
+# Episodes (append one row per finished episode; next number = last + 1)
+| ep | slug | title | publish (Prague) | status |
+|---|---|---|---|---|
+| 50 | gun-space | What Happens If You Fire a Gun in Space? | manual | delivered |
+| 51 | coin-bh | What If a Coin-Sized Black Hole Appeared on Your Table? | manual | delivered |
+| 52 | cube-earth | What If Earth Was a Cube? | manual | delivered |
+| 53 | bh-collide | What If Two Black Holes Crashed Into Each Other? | manual | delivered |
+| 54 | saturn-moon | What If Saturn Replaced Our Moon? | manual | delivered |
+| 55 | alien-trip | What If Aliens From the Nearest Star Set Off to Visit Us? | manual | delivered |
+| 56 | dino-miss | What If the Dinosaur Asteroid Had Missed? | manual | delivered |
+| 57 | bh-planet9 | What If a Black Hole Is Hiding in Our Solar System? | manual | delivered |
+| 58 | alien-mega | What If Aliens Were Building Something Around a Star? | manual | delivered |
+| 59 | moon-gone | What If the Moon Disappeared Tonight? | manual | delivered |
+| 60 | sun-bh | What If the Sun Turned Into a Black Hole? | manual | delivered |
+| 61 | bh-head | What If You Stood Next to a Black Hole? | manual | delivered |
+| 62 | blc1 | What If We Already Caught an Alien Signal? | manual | delivered |
+| 63 | venus-life | What If There's Life in the Clouds of Venus? | manual | delivered |
+| 64 | earth-rings | What If Earth Had Rings Like Saturn? | manual | delivered |
+| 65 | gold-stars | What If Your Gold Came From Dead Stars? | manual | delivered |
+| 66 | k218b | What If We Just Smelled Alien Life? | manual | delivered |

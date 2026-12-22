@@ -1,0 +1,15 @@
+Is There Sound in Space? — chalkboard Short (episode 9, with Dusty)
+All pictures are drawn by code (engine/chalk.js, adapted from the Lemo-Opuscar whiteboard engine, MIT). No generated images, no stock footage.
+
+Lettering on the board
+  EMS Tech — SIL Open Font License 1.1. Single-line font by Sheldon B. Michaels, derived from "Architects Daughter"
+  by Kimberly Geswein; SVG conversion by Windell H. Oskay (Evil Mad Scientist).
+Captions
+  Architects Daughter — Kimberly Geswein, SIL Open Font License 1.1 (fonts/OFL.txt).
+Voice
+  Kokoro-82M (Apache 2.0) via the kokoro-onnx model files, voice am_michael.
+  Pronunciation from the misaki US English dictionary (hexgrad/misaki, Apache 2.0).
+Music, foley and sound design
+  Original, synthesized in mix.py (no samples).
+Toolkit
+  Lemo-Opuscar render tools (MIT).
