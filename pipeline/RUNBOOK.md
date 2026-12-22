@@ -56,7 +56,7 @@ Outputs land in /home/claude/deliver (mp4 at −14 LUFS, .srt, thumbnail, source
 2. `vidiq_video_upload` with that `url` → uploadId (poll `vidiq_job_poll` if needed).
 3. `vidiq_social_account_list` → YouTube `platformAccountId`. `vidiq_social_post_draft_create`: one YOUTUBE destination,
    `title` (English, ≤100 chars, with 1–2 emoji), `text` = English description with a short hook, "Sources:" list and 5 hashtags,
-   `tags` (10–15), `categoryId` 28, **`privacyStatus: "public"` + `publishAt`** (the user's standing choice: public at the scheduled time).
+   `tags` (10–15), `categoryId` 28, **`privacyStatus: "public"` + `publishAt`** (the user's standing choice: public at the scheduled time), **`containsSyntheticMedia: false`** (decided once: chalk animation, nothing realistic). Set everything in draft_create — a later draft_update of one field has reset publishAt before; if you update, re-check `scheduledFor` and re-send publishAt.
 4. **Do NOT publish yet.** vidIQ requires the user's approval of the draft.
 
 ## 6. Report to the user (Czech) and wait
@@ -73,5 +73,7 @@ Append rows to `pipeline/state/episodes.md` (status `draft` → `scheduled` afte
 copy `work/sNN.js` + `ksNN.txt` into `examples/` only if they add a new reusable pattern; commit + push the repo (pipeline/ and videos/ together).
 
 ## Limits
+- vidIQ free plan: max 3 YouTube uploads per day (resets midnight Pacific). Weekend = 2, fine.
+- When the user says ok, publish, then `vidiq_social_post_status` and give the youtu.be links; update episodes.md status to scheduled with the link.
 - If anything fails (bootstrap, render, upload, vidIQ), still deliver the mp4 to the user and say exactly what failed.
 - Never publish without the user's "ok". Never use TikTok/Instagram (YouTube only for now).

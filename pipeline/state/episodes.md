@@ -16,5 +16,5 @@
 | 62 | blc1 | What If We Already Caught an Alien Signal? | manual | delivered |
 | 63 | venus-life | What If There's Life in the Clouds of Venus? | manual | delivered |
 | 64 | earth-rings | What If Earth Had Rings Like Saturn? | manual | delivered |
-| 65 | gold-stars | What If Your Gold Came From Dead Stars? | manual | delivered |
-| 66 | k218b | What If We Just Smelled Alien Life? | manual | delivered |
+| 65 | gold-stars | What If Your Gold Came From Dead Stars? | 2026-12-23 19:00 | scheduled (https://youtu.be/f9e96bxUZ4c) |
+| 66 | k218b | What If We Just Smelled Alien Life? | 2026-12-24 19:00 | scheduled (https://youtu.be/ySJxGrPJpfs) |
