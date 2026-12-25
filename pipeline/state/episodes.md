@@ -18,4 +18,4 @@
 | 64 | earth-rings | What If Earth Had Rings Like Saturn? | manual | delivered |
 | 65 | gold-stars | What If Your Gold Came From Dead Stars? | 2026-12-23 19:00 | scheduled (https://youtu.be/f9e96bxUZ4c) |
 | 66 | k218b | What If We Just Smelled Alien Life? | 2026-12-24 19:00 | scheduled (https://youtu.be/ySJxGrPJpfs) |
-| 67 | bh-wake | What If Our Galaxy's Black Hole Woke Up Tonight? | 2026-12-25 19:00 | draft (vidIQ postId 0fd29be6-9d3f-4ac7-a1de-93c32157d8b2, čeká na ok) |
+| 67 | bh-wake | What If Our Galaxy's Black Hole Woke Up Tonight? | 2026-12-25 19:00 | scheduled (https://youtu.be/REhDbP-GOxQ) |
