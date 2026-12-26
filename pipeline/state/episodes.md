@@ -19,3 +19,5 @@
 | 65 | gold-stars | What If Your Gold Came From Dead Stars? | 2026-12-23 19:00 | scheduled (https://youtu.be/f9e96bxUZ4c) |
 | 66 | k218b | What If We Just Smelled Alien Life? | 2026-12-24 19:00 | scheduled (https://youtu.be/ySJxGrPJpfs) |
 | 67 | bh-wake | What If Our Galaxy's Black Hole Woke Up Tonight? | 2026-12-25 19:00 | scheduled (https://youtu.be/REhDbP-GOxQ) |
+| 68 | europa-ocean | What If an Alien Ocean Is Hiding Next Door? | 2026-12-26 13:30 | draft (vidIQ post 868271be-d04e-4f90-b511-5c63761201d2) |
+| 69 | rogue-bh | What If a Black Hole Was Drifting Toward Us? | 2026-12-26 19:30 | draft (vidIQ post 394c35a5-47b0-4d16-9ae8-70791e2ed790) |
