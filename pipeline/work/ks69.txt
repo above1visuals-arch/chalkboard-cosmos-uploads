@@ -1,0 +1,1 @@
+[[0,'POINT','wow'],[3.68,'OPEN','smile'],[7.4,'POINT','wow'],[10.25,'POINT','wow'],[13.2,'OPEN','smile'],[16.88,'POINT','smile'],[20.8,'OPEN','wow'],[24.06,'POINT','wow'],[27.93,'SHH','wink'],[31.6,'POINT','wow']]
