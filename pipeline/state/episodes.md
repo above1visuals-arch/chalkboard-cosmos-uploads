@@ -21,3 +21,5 @@
 | 67 | bh-wake | What If Our Galaxy's Black Hole Woke Up Tonight? | 2026-12-25 19:00 | scheduled (https://youtu.be/REhDbP-GOxQ) |
 | 68 | europa-ocean | What If an Alien Ocean Is Hiding Next Door? | 2026-12-26 13:30 | scheduled (https://youtu.be/JAmr1mJqffA) |
 | 69 | rogue-bh | What If a Black Hole Was Drifting Toward Us? | 2026-12-26 19:30 | scheduled (https://youtu.be/Z1xuxvD-0Mo) |
+| 70 | solar-storm | What If the Biggest Solar Storm Hit Today? | 2026-12-27 13:30 | draft (vidIQ post fc33b627-05e6-4d77-8b44-93144a588bd5) |
+| 71 | andromeda | What If Another Galaxy Crashed Into Ours? | 2026-12-27 19:30 | draft (vidIQ post 95916d45-a168-450a-a02c-af18b9cd9669) |
