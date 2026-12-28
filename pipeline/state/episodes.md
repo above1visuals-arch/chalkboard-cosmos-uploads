@@ -23,4 +23,4 @@
 | 69 | rogue-bh | What If a Black Hole Was Drifting Toward Us? | 2026-12-26 19:30 | scheduled (https://youtu.be/Z1xuxvD-0Mo) |
 | 70 | solar-storm | What If the Biggest Solar Storm Hit Today? | 2026-12-27 13:30 | scheduled (https://youtu.be/-248WqGY2EE) |
 | 71 | andromeda | What If Another Galaxy Crashed Into Ours? | 2026-12-27 19:30 | scheduled (https://youtu.be/AAEPPJMfPac) |
-| 72 | mars-spots | What If We Already Found Life on Mars? | 2026-12-28 19:00 | draft (vidIQ post c0e640d4-4487-4011-ad2b-08bd9e64d712) |
+| 72 | mars-spots | What If We Already Found Life on Mars? | 2026-12-28 19:00 | scheduled (https://youtu.be/ntc-95yvLmA) |
