@@ -24,3 +24,4 @@
 | 70 | solar-storm | What If the Biggest Solar Storm Hit Today? | 2026-12-27 13:30 | scheduled (https://youtu.be/-248WqGY2EE) |
 | 71 | andromeda | What If Another Galaxy Crashed Into Ours? | 2026-12-27 19:30 | scheduled (https://youtu.be/AAEPPJMfPac) |
 | 72 | mars-spots | What If We Already Found Life on Mars? | 2026-12-28 19:00 | scheduled (https://youtu.be/ntc-95yvLmA) |
+| 73 | bubble-crash | What If Another Universe Crashed Into Ours? | 2026-12-29 19:00 | draft (vidIQ postId 0ae044cc-3939-43ae-bbd5-55b9094197f6, waiting for ok) |
