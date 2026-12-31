@@ -26,3 +26,4 @@
 | 72 | mars-spots | What If We Already Found Life on Mars? | 2026-12-28 19:00 | scheduled (https://youtu.be/ntc-95yvLmA) |
 | 73 | bubble-crash | What If Another Universe Crashed Into Ours? | 2026-12-29 19:00 | scheduled (https://youtu.be/7yo3vPz_PYg) |
 | 74 | spin-drag | What If Space Itself Spun You Around? | 2026-12-30 19:00 | scheduled (https://youtu.be/Q4iOYumuSmw) |
+| 75 | radio-leak | What If Aliens Are Listening to Our TV? | 2026-12-31 19:00 | draft (vidIQ post 5ee71f68-a330-4899-9d05-f8d288fb6472) |
