@@ -27,3 +27,4 @@
 | 73 | bubble-crash | What If Another Universe Crashed Into Ours? | 2026-12-29 19:00 | scheduled (https://youtu.be/7yo3vPz_PYg) |
 | 74 | spin-drag | What If Space Itself Spun You Around? | 2026-12-30 19:00 | scheduled (https://youtu.be/Q4iOYumuSmw) |
 | 75 | radio-leak | What If Aliens Are Listening to Our TV? | 2026-12-31 19:00 | scheduled (https://youtu.be/OqLyWfMowGk) |
+| 76 | star-shred | What If a Black Hole Shredded a Star? | 2027-01-01 19:00 | draft (vidIQ postId 83441b7c-f78f-4f0a-8a82-b2bcbe7a77e8, rev 66bcc201) |
