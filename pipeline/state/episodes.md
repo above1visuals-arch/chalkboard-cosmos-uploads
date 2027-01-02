@@ -28,5 +28,5 @@
 | 74 | spin-drag | What If Space Itself Spun You Around? | 2026-12-30 19:00 | scheduled (https://youtu.be/Q4iOYumuSmw) |
 | 75 | radio-leak | What If Aliens Are Listening to Our TV? | 2026-12-31 19:00 | scheduled (https://youtu.be/OqLyWfMowGk) |
 | 76 | star-shred | What If a Black Hole Shredded a Star? | 2027-01-01 19:00 | scheduled (https://youtu.be/cEZbzL08Nok) |
-| 77 | betelgeuse | What If a Giant Star Exploded Tonight? | 2027-01-02 13:30 | draft (vidIQ post 2695d132-5485-4ab9-9e4c-49ad71c51844 rev dddada04) |
-| 78 | blazar | What If a Black Hole Aimed Its Jet at Us? | 2027-01-02 19:30 | draft (vidIQ post b77bd22e-9661-4209-ad87-a6e53dd42bfa rev 33f7242a) |
+| 77 | betelgeuse | What If a Giant Star Exploded Tonight? | 2027-01-02 13:30 | scheduled (https://youtu.be/dkZhw0Nc7mI) |
+| 78 | blazar | What If a Black Hole Aimed Its Jet at Us? | 2027-01-02 19:30 | scheduled (https://youtu.be/LM3F4gJUvFs) |
